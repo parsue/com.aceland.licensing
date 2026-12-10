@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 ---
 # Release - published
 
+## [1.0.2] - 2026-12-10
+### Modified
+- Verify Interval is changed from 10 mins to 1 hour 
+
 ## [1.0.1] - 2026-09-16
 ### Fixed
 - License window now reliably rebinds when opened for a different product. Previously, opening one product's License window and then another product's License menu did not switch the window content (a single shared window instance kept the first product's binding). The window now re-binds the incoming product handle, refreshes its title, and focuses / repaints on every open.
